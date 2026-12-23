@@ -1,0 +1,10 @@
+{
+  "displayname": "WestMaestro",
+  "what": "Six-voice West-Coast synthesizer inspired by the Buchla 259 complex oscillator and 292 vactrol Low-Pass Gate with 5-stage wavefolder, through-zero FM, uncertainty modulation, live wavefolder scope, spring reverb, 48 presets, and 64 user slots.",
+  "author": "Maestro Aamann",
+  "kinds": [
+    "synth"
+  ],
+  "image": "docs/img/screen-home.png",
+  "color": "#FFD44D"
+}

@@ -1,0 +1,20 @@
+# WestMaestro — West-Coast Buchla 259 Wavefolder + 292 Vactrol LPG Polysynth for M-VAVE FM-1
+name = "WESTMAESTRO"
+id_prefix = "FM-1_72"
+author = "Maestro Aamann"
+licence = "MPL-2.0"
+tagline = "West-Coast Buchla 259 complex oscillator, 5-stage wavefolder, and 292 vactrol Low-Pass Gate polysynth with live wavefolder scope"
+description = "Six-voice West-Coast synthesizer for M-VAVE FM-1 inspired by the Buchla 259 Complex Oscillator, 292 Vactrol Low-Pass Gate (Both/LPF/VCA), 281 Dual Function Generator, and 266 Source of Uncertainty. Features through-zero linear FM, 5-stage wavefolder with symmetry, organic dual-stage vactrol ring, live wavefolder oscilloscope, BBD delay, stereo chorus, spring and hall reverb, 48 musical West-Coast factory presets, and 64 saveable user slots."
+tags = ["synth", "midi", "ambient", "experimental"]
+install = "https://github.com/maestroaamann/fm1-westmaestro/releases/latest"
+repo = "https://github.com/maestroaamann/fm1-westmaestro"
+screenshot = "docs/img/screen-home.png"
+
+sources = ["dsp/wm_dsp.c"]
+include = ["dsp"]
+o2 = ["dsp/wm_dsp.c"]
+
+ble = true
+ble_stack = "own"
+ble_pairing = true
+companion = true

@@ -1,0 +1,10 @@
+build/
+*.wav
+*.o
+*.elf
+*.bin
+*.lst
+*.map
+*.pyc
+__pycache__/
+web/
